@@ -1,0 +1,15 @@
+.block-container {padding-top: 2rem; max-width: 800px;}
+h1 {
+    background: linear-gradient(90deg, #6C5CE7, #00B894);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+div.stButton > button {
+    border-radius: 12px; border: none; font-weight: 600;
+    padding: 0.6rem 1.6rem; color: white;
+    background: linear-gradient(90deg, #6C5CE7, #a29bfe);
+}
+div.stButton > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(108, 92, 231, 0.35);
+}
