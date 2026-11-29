@@ -95,6 +95,3 @@ Example goals to try:
 ## Author
 
 Likitha Nandini - [GitHub](https://github.com/Likithanandini252005)
-## Screenshot
-
-![SmartTask Agent UI](screenshots/ui.png)
